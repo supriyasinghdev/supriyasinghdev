@@ -218,7 +218,11 @@ using generate_graph.py.
  
 <div align="center">
  
-<img src="./contribution-graph.svg" alt="Contribution Graph" width="100%"/>
+<img
+  src="https://fabianocouto-activity-graph.vercel.app/graph/?username=supriyasinghdev&theme=github-compact&hide_border=true&area=true"
+  alt="Supriya Singh GitHub Contribution Graph"
+  width="100%"
+/>
  
 </div>
  
